@@ -1,0 +1,120 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chirag ❤️ Riya</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 28px;
+    max-width: 360px;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #ff4b6e;
+}
+
+p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+button {
+    border: none;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    background: #ff4b6e;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/audio/2022/10/03/audio_54d2b7b3a1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card" id="card">
+
+    <!-- INTRO SCREEN -->
+    <div id="step1">
+        <h1>Riya 💖</h1>
+        <p>
+            You are honestly the prettiest soul I know.  
+            Beautiful, hot, smart —  
+            and those chubby cheeks that melt my heart every time 🥹  
+            <br><br>
+            You feel like my little princess 👑  
+            someone I want to protect, pamper,  
+            and choose for the rest of my life 💕
+        </p>
+        <button onclick="goToStep2()">Okay ❤️</button>
+    </div>
+
+    <!-- QUESTION SCREEN -->
+    <div id="step2" style="display:none;">
+        <h1>One honest question… 💗</h1>
+        <p>
+            I know I irritate you a lot,  
+            tease you, trouble you,  
+            and sometimes act like I don’t care…  
+            <br><br>
+            but deep down —  
+            can you see that it’s always been <b>you</b> for me?
+        </p>
+        <button onclick="goToStep3()">Yes… I do 💕</button>
+    </div>
+
+    <!-- FINAL SCREEN -->
+    <div id="step3" style="display:none;">
+        <h1>Chirag ❤️ Riya</h1>
+        <p>
+            I don’t promise perfection.  
+            But I promise effort, loyalty,  
+            laughter, patience, and love — always 🌹  
+            <br><br>
+            Will you be mine?  
+            Not just today,  
+            but for all the tomorrows we’ll share 💍  
+            <br><br>
+            — Chirag
+        </p>
+    </div>
+
+</div>
+
+<script>
+function goToStep2() {
+    document.getElementById("step1").style.display = "none";
+    document.getElementById("step2").style.display = "block";
+}
+
+function goToStep3() {
+    document.getElementById("step2").style.display = "none";
+    document.getElementById("step3").style.display = "block";
+}
+</script>
+
+</body>
+</html>
